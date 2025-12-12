@@ -1,0 +1,77 @@
+/* Full page background */
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: "Poppins", sans-serif;
+    background: url("https://img.freepik.com/premium-photo/scene-earth-with-different-weathers-rain-thunders-from-dark-clouds-with-sunlight-heat-weather-from-sky-concepts-extreme-weather-climate-change-global-warming_9083-29874.jpg?semt=ais_hybrid&w=740&q=80")
+                no-repeat center center/cover;
+}
+
+/* Input label */
+label {
+    font-size: 30px;
+    font-weight: 500px;
+    color:brown; /* soft cloudy white-blue */
+    margin-bottom: 10px;
+}
+
+/* Input box */
+#input {
+    padding: 10px 15px;
+    width: 250px;
+    border-radius: 12px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    margin-bottom: 10px;
+
+    /* Weather-style Glass */
+    background: rgba(240, 248, 255, 0.25); /* light blue tint */
+    border: 1px solid rgba(200, 225, 255, 0.45);
+    backdrop-filter: blur(12px);
+    color: #083358; /* dark blue = readable */
+}
+
+/* Button style */
+button {
+    padding: 10px 20px;
+    border-radius: 12px;
+    border: none;
+    margin-bottom: 20px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+
+    /* Soft blue Glass effect */
+    background: rgba(220, 235, 255, 0.25);
+    border: 1px solid rgba(180, 210, 255, 0.5);
+    backdrop-filter: blur(12px);
+    color: #083358;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: rgba(220, 235, 255, 0.45);
+}
+
+/* Weather result area */
+#main {
+    width: 300px;
+    min-height: 120px;
+    padding: 20px;
+    text-align: center;
+    font-size: 26px;
+    color: #083358;
+
+    /* Glassmorphism box */
+    background: rgba(225, 240, 255, 0.30); /* sky-tone glass */
+    border: 1px solid rgba(190, 220, 255, 0.5);
+    border-radius: 20px;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 8px 25px rgba(0, 40, 80, 0.3);
+}
